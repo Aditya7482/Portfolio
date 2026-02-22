@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Varma | AI/ML Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#0f172a;
+    color:#fff;
+}
+header{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 10%;
+    background:#0f172a;
+    z-index:1000;
+}
+header h1{
+    color:#38bdf8;
+}
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+nav a:hover{
+    color:#38bdf8;
+}
+section{
+    padding:100px 10%;
+}
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.hero h2{
+    font-size:48px;
+}
+.hero span{
+    color:#38bdf8;
+}
+.btn{
+    margin-top:20px;
+    background:#38bdf8;
+    padding:12px 25px;
+    width:fit-content;
+    border-radius:6px;
+    text-decoration:none;
+    color:black;
+}
+.skills,.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-6px);
+    background:#334155;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+a{color:#38bdf8;}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aditya Varma</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I'm <span>Aditya Varma</span></h2>
+    <p>AI/ML Developer | SQL | Python | Java | MongoDB</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a passionate AI/ML developer with strong knowledge in SQL, Python, Java, MongoDB and MS Tools.
+I love building smart applications and solving real-world problems using data.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="card">AI & Machine Learning</div>
+<div class="card">Python Programming</div>
+<div class="card">SQL Databases</div>
+<div class="card">MongoDB</div>
+<div class="card">Java</div>
+<div class="card">Git & GitHub</div>
+<div class="card">MS Excel & Power BI</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<div class="card">
+<h3>AI Prediction System</h3>
+<p>Machine learning based prediction engine with high accuracy.</p>
+</div>
+<div class="card">
+<h3>SQL Management System</h3>
+<p>Optimized database application with fast queries.</p>
+</div>
+<div class="card">
+<h3>Data Analytics Dashboard</h3>
+<p>Interactive business insights using Power BI.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:adityavarma407@gmail.com">adityavarma407@gmail.com</a></p>
+<p>GitHub: <a href="https://github.com/Aditya7482" target="_blank">github.com/Aditya7482</a></p>
+<p>CodeChef: <a href="https://www.codechef.com/users/super_foxes_26" target="_blank">super_foxes_26</a></p>
+</section>
+
+<footer>
+<p>© 2026 Aditya Varma | Portfolio</p>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.onclick=e=>{
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+  }
+});
+</script>
+
+</body>
+</html>
